@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "titulo": "Implementación de una API REST con FastAPI",
+    "slug": "implementacion-api-rest-fastapi",
+    "contenido": "Guía práctica sobre cómo estructurar endpoints CRUD, validación con Pydantic y manejo de códigos de estado HTTP.",
+    "categoria": "Desarrollo Web",
+    "estado": "PUBLICADO",
+    "fecha_creacion": "2026-12-03T16:10:25.199011+00:00"
+  }
+]
